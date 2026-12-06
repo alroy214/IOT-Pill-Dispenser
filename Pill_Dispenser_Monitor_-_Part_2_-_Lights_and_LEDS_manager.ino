@@ -14,8 +14,8 @@
 
   Video link: https://youtu.be/kLSAgJ6cDpY.
   Created By:
-  Eitan Alroy REDACTED
-  Lior Baruch REDACTED
+  Eitan Alroy
+  Lior Baruch
 */
 #define BLYNK_PRINT SerialUSB
 #define BLYNK_DEBUG SerialUSB
