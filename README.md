@@ -1,6 +1,6 @@
 # IoT Pill Dispenser Monitor
 
-An embedded systems prototype exploring how connected sensors and accessible feedback can help older adults identify the appropriate medication compartment and keep caregivers informed.
+An embedded monitoring prototype designed to make medication-compartment interactions easier to understand through sensor processing, local feedback and remote notifications. The firmware separates sensing and status reporting from weekday-based compartment illumination.
 
 ![C++](https://img.shields.io/badge/C%2B%2B-Arduino-00979D) ![Status](https://img.shields.io/badge/Status-Academic%20prototype-64748b)
 
@@ -18,13 +18,12 @@ An embedded systems prototype exploring how connected sensors and accessible fee
 | LED manager | Weekday-based compartment illumination and NeoPixel indicators. |
 | Connectivity | ESP8266 Wi-Fi, Blynk, and Integromat integrations for remote monitoring and notifications. |
 
-## Features
+## Engineering approach
 
-- Detects interactions with medication compartments.
-- Reports expected or unexpected compartment interactions and missing daily interactions.
-- Monitors temperature and issues overheating alerts.
-- Provides colored LEDs and spoken feedback.
-- Synchronizes weekday information using Blynk RTC.
+- **Sensor processing:** exponential smoothing of capacitive and temperature readings, followed by interval-based peak tracking and threshold checks.
+- **Event logic:** weekday-aware classification of compartment interactions, notification flags and daily state resets.
+- **Feedback:** NeoPixel status indicators, spoken alerts and a dedicated LED controller for the current compartment.
+- **Connectivity:** Blynk virtual pins and RTC synchronization connect device state to the original notification integrations.
 
 ## Repository contents
 
